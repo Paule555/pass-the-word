@@ -23,6 +23,18 @@ export type Phase =
 /** Welche Rolle der aktuell aktive Spieler in dieser Runde hat. */
 export type TurnRole = 'starter' | 'chain' | 'guess'
 
+/** Ergebnis einer abgeschlossenen Runde – für die Verlaufs-Übersicht. */
+export interface RoundResult {
+  /** 1-basierte Rundennummer. */
+  round: number
+  kategorie: string
+  secretWord: string
+  guessWord: string
+  correct: boolean
+  starterName: string
+  guesserName: string
+}
+
 export interface GameState {
   phase: Phase
   players: string[]
@@ -48,6 +60,9 @@ export interface GameState {
 
   /** Bereits gespielte Karten-IDs (für „nicht wiederholen"). */
   usedCardIds: string[]
+
+  /** Ergebnisse aller bisher abgeschlossenen Runden (für die Übersicht). */
+  history: RoundResult[]
 
   roundsPlayed: number
   roundsCorrect: number

@@ -1,5 +1,5 @@
 import { CARDS } from '../data/cards'
-import type { Action, Card, GameState, TurnRole } from './types'
+import type { Action, Card, GameState, RoundResult, TurnRole } from './types'
 
 /** Zieht eine noch nicht benutzte Karte; sind alle benutzt, wird neu gemischt. */
 function drawCard(usedCardIds: string[]): { card: Card; usedCardIds: string[] } {
@@ -73,6 +73,7 @@ export function createInitialState(): GameState {
     chain: [],
     guessIndex: null,
     usedCardIds: [],
+    history: [],
     roundsPlayed: 0,
     roundsCorrect: 0,
   }
@@ -108,11 +109,22 @@ export function gameReducer(state: GameState, action: Action): GameState {
     }
 
     case 'SUBMIT_GUESS': {
+      if (!state.card) return state
       const correct = action.index === state.secretIndex
+      const result: RoundResult = {
+        round: state.history.length + 1,
+        kategorie: state.card.kategorie,
+        secretWord: state.card.begriffe[state.secretIndex],
+        guessWord: state.card.begriffe[action.index],
+        correct,
+        starterName: state.players[state.turnOrder[0]],
+        guesserName: state.players[state.turnOrder[state.turnOrder.length - 1]],
+      }
       return {
         ...state,
         guessIndex: action.index,
         phase: 'reveal',
+        history: [...state.history, result],
         roundsPlayed: state.roundsPlayed + 1,
         roundsCorrect: state.roundsCorrect + (correct ? 1 : 0),
       }

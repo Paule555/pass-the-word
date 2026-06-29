@@ -1,4 +1,5 @@
 import type { GameState } from '../game/types'
+import { GameOverview } from './GameOverview'
 import { Button, Header, Screen } from './ui'
 
 /**
@@ -54,7 +55,7 @@ export function RevealScreen({
         </p>
       </div>
 
-      <div className="mt-6 flex-1">
+      <div className="mt-6">
         <h2 className="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">
           Die Kette
         </h2>
@@ -90,7 +91,10 @@ export function RevealScreen({
         </ol>
       </div>
 
-      <div className="mt-6 flex flex-col gap-3">
+      {/* Übersicht: wie das Spiel bisher gelaufen ist. */}
+      <GameOverview history={state.history} />
+
+      <div className="mt-8 flex flex-col gap-3">
         <Button onClick={onNextRound}>Nächste Runde</Button>
         <Button variant="ghost" onClick={onEnd}>
           Spiel beenden
