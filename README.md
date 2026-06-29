@@ -4,6 +4,15 @@ Ein Partyspiel nach dem Prinzip **„Stille Post mit Wort-Assoziationen"** – k
 auf **einem einzigen Gerät**. Die Spieler sitzen zusammen und reichen das Handy reihum
 weiter. Kein Server, kein Login, keine Internetverbindung nötig. UI auf Deutsch, mobile-first.
 
+## 🎮 Jetzt spielen
+
+**→ https://paule555.github.io/pass-the-word/**
+
+Einfach auf Handy oder Rechner im Browser öffnen (am besten als Lesezeichen / zum
+Home-Bildschirm hinzufügen). Gehostet über **GitHub Pages**: Jeder Push auf `main`
+baut die App per GitHub Actions ([.github/workflows/deploy.yml](.github/workflows/deploy.yml))
+und veröffentlicht sie automatisch neu.
+
 ## Spielprinzip
 
 Eine **Karte** besteht aus 6 thematisch verwandten Begriffen (z. B. _Filmschurken:
