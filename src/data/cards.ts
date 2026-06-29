@@ -173,4 +173,85 @@ export const CARDS: Card[] = [
     kategorie: 'Berufe in Uniform',
     begriffe: ['Polizist', 'Feuerwehrmann', 'Pilot', 'Soldat', 'Kapitän', 'Briefträger'],
   },
+
+  // ── Lustig & alltäglich ───────────────────────────────────────────────────
+  {
+    id: 'trickfilmfiguren',
+    kategorie: 'Trickfilmfiguren',
+    begriffe: ['Homer Simpson', 'SpongeBob', 'Bugs Bunny', 'Mickey Mouse', 'Pikachu', 'Bart Simpson'],
+  },
+  {
+    id: 'mode-suenden',
+    kategorie: 'Mode-Sünden',
+    begriffe: ['Vokuhila', 'Crocs', 'Socken in Sandalen', 'Bauchtasche', 'Hawaiihemd', 'Jesuslatschen'],
+  },
+  {
+    id: 'typisch-deutsch',
+    kategorie: 'Typisch deutsch',
+    begriffe: ['Gartenzwerg', 'Mülltrennung', 'Bratwurst', 'Autobahn', 'Sauerkraut', 'Lederhose'],
+  },
+  {
+    id: 'trash-tv',
+    kategorie: 'Trash-TV',
+    begriffe: ['Dschungelcamp', 'Der Bachelor', 'DSDS', 'Big Brother', 'Love Island', 'Bauer sucht Frau'],
+  },
+  {
+    id: 'deutsche-show-legenden',
+    kategorie: 'Deutsche Show-Legenden',
+    begriffe: ['Thomas Gottschalk', 'Dieter Bohlen', 'Stefan Raab', 'Otto Waalkes', 'Hape Kerkeling', 'Verona Pooth'],
+  },
+  {
+    id: 'tiere-schlechter-ruf',
+    kategorie: 'Tiere mit schlechtem Ruf',
+    begriffe: ['Hai', 'Ratte', 'Spinne', 'Schlange', 'Geier', 'Wespe'],
+  },
+
+  // ── Politiker & Mächtige ──────────────────────────────────────────────────
+  {
+    id: 'bekannte-politiker',
+    kategorie: 'Sehr bekannte Politiker',
+    begriffe: ['Donald Trump', 'Angela Merkel', 'Wladimir Putin', 'Barack Obama', 'Kim Jong-un', 'Boris Johnson'],
+  },
+  {
+    id: 'deutsche-politiker',
+    kategorie: 'Deutsche Politiker',
+    begriffe: ['Olaf Scholz', 'Friedrich Merz', 'Robert Habeck', 'Markus Söder', 'Christian Lindner', 'Sahra Wagenknecht'],
+  },
+  {
+    id: 'historische-herrscher',
+    kategorie: 'Historische Herrscher',
+    begriffe: ['Kleopatra', 'Napoleon', 'Julius Cäsar', 'Dschingis Khan', 'Heinrich VIII.', 'Ludwig XIV.'],
+  },
+  {
+    id: 'friedensikonen',
+    kategorie: 'Friedensikonen & Vorbilder',
+    begriffe: ['Mahatma Gandhi', 'Nelson Mandela', 'Mutter Teresa', 'Dalai Lama', 'Martin Luther King', 'Albert Schweitzer'],
+  },
+  {
+    id: 'superreiche',
+    kategorie: 'Superreiche',
+    begriffe: ['Elon Musk', 'Jeff Bezos', 'Bill Gates', 'Mark Zuckerberg', 'Warren Buffett', 'Dagobert Duck'],
+  },
+
+  // ── Schwarzer Humor / morbide ─────────────────────────────────────────────
+  {
+    id: 'weltuntergang',
+    kategorie: 'Weltuntergangs-Szenarien',
+    begriffe: ['Meteoriteneinschlag', 'Atomkrieg', 'Zombie-Apokalypse', 'Killer-KI', 'Supervulkan', 'Alien-Invasion'],
+  },
+  {
+    id: 'verschwoerungstheorien',
+    kategorie: 'Verschwörungstheorien',
+    begriffe: ['Flache Erde', 'Echsenmenschen', 'gefälschte Mondlandung', 'Chemtrails', 'Illuminati', 'Bermudadreieck'],
+  },
+  {
+    id: 'historische-seuchen',
+    kategorie: 'Historische Seuchen',
+    begriffe: ['Pest', 'Cholera', 'Spanische Grippe', 'Pocken', 'Tuberkulose', 'Malaria'],
+  },
+  {
+    id: 'morbide-berufe',
+    kategorie: 'Morbide Berufe',
+    begriffe: ['Henker', 'Totengräber', 'Leichenbestatter', 'Pathologe', 'Einbalsamierer', 'Kammerjäger'],
+  },
 ]
